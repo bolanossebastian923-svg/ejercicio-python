@@ -1,0 +1,4 @@
+108978,lorena,vargas,lorena847@gmail.com,femenino
+105784,marcos,meneses,marc87@gmail.com,masculino
+109876,roberto,quinayas,rober567@gmail.com,masculino
+324556,mariana,ruiz,mari98@gmail.com,femenino
